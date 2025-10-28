@@ -1,0 +1,50 @@
+* {
+  transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1), 
+              color 0.5s cubic-bezier(0.4, 0, 0.2, 1), 
+              border-color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1), 
+              color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Smooth transitions for Material-UI components */
+.MuiCard-root,
+.MuiPaper-root,
+.MuiTableCell-root,
+.MuiButton-root,
+.MuiIconButton-root,
+.MuiChip-root,
+.MuiTableRow-root {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Dark mode specific hover fixes */
+[data-mui-color-scheme="dark"] .MuiTableRow-root:hover {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+[data-mui-color-scheme="light"] .MuiTableRow-root:hover {
+  background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Remove white background on hover in dark mode */
+.MuiTableCell-root,
+.MuiTableRow-root {
+  background-image: none !important;
+}
